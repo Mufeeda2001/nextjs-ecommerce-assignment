@@ -1,0 +1,58 @@
+export const products = [
+  {
+    id: 1,
+    title: "SHORT SLEEVE SHIRT",
+    description: "Men's Short Sleeve Letter Print Pattern, Casual Summer Style",
+    price: 13.07,
+    image: "https://m.media-amazon.com/images/I/51AcJKEVcSL.jpg",
+  },
+  {
+    id: 2,
+    title: "LINEN SHIRT",
+    description: "Women's Beige Long Sleeve Cotton Linen Shirt",
+    price: 13.07,
+    image: "https://m.media-amazon.com/images/I/51SD9fX5klL.jpg",
+  },
+  {
+    id: 3,
+    title: "CHECK SHIRT",
+    description: "Allen Solly Junior White Check Shirt",
+    price: 14.86,
+    image: "https://m.media-amazon.com/images/I/71Yj6q2K86L.jpg",
+  },
+  {
+    id: 4,
+    title: "REGULAR FIT T-SHIRT",
+    description: "GRECIILOOKS Plain Regular Fit Casual T-Shirt",
+    price: 13.09,
+    image: "https://m.media-amazon.com/images/I/91b8rO1qwoL._AC_UY1100_.jpg",
+  },
+  {
+    id: 5,
+    title: "FLORAL COTTON SHIRT",
+    description: "Half Sleeve Printed Stylish Shirt",
+    price: 11.28,
+    image: "https://m.media-amazon.com/images/I/71fakt08T+L._AC_UY350_.jpg",
+  },
+  {
+    id: 6,
+    title: "STRAIGHT FIT JEANS",
+    description: "Relaxed Fit Mid Rise Light Blue Jeans",
+    price: 18.79,
+    image: "https://rukmini1.flixcart.com/image/1500/1500/xif0q/jean/f/5/w/32-kkum-gruff-original-imahkfzr2bf2b9ra.jpeg?q=70",
+  },
+  {
+    id: 7,
+    title: "KOREAN STYLE TROUSER",
+    description: "Loose Fit Straight Joggers",
+    price: 14.81,
+    image: "https://m.media-amazon.com/images/I/81h8+7smbhL._AC_UY1100_.jpg",
+  },
+  {
+    id: 8,
+    title: "BAGGY JEANS",
+    description: "Classic Stretchable Denim Jeans",
+    price: 14.49,
+    image: "https://assets.myntassets.com/w_412,q_50,,dpr_3,fl_progressive,f_webp/assets/images/2025/AUGUST/26/YXiQBQJK_3279fed53c8e49ed93c910e4ccca2cf0.jpg",
+  },
+];

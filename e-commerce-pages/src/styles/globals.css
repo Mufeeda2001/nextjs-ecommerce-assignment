@@ -1,0 +1,179 @@
+.about-bg {
+  background: #d8f1ff;
+  min-height: 100vh;
+  padding: 60px 0;
+}
+
+.about-card {
+  max-width: 1050px;
+  margin: auto;
+  background: #fff1f6;
+  border-radius: 10px;
+  padding: 60px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.about-title {
+  color: #d63384;
+  font-size: 45px;
+  font-weight: bold;
+}
+
+.about-subtitle {
+  color: #444;
+  line-height: 1.5;
+}
+
+.about-text {
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+.text-pink {
+  color: #d63384;
+}
+
+.offer-scroll {
+  display: flex;
+  overflow-x: auto;
+  gap: 25px;
+  padding-bottom: 20px;
+}
+
+.offer-scroll::-webkit-scrollbar {
+  height: 8px;
+}
+
+.offer-scroll::-webkit-scrollbar-thumb {
+  background: #999;
+  border-radius: 20px;
+}
+
+.offer-card {
+  min-width: 320px;
+
+  background: linear-gradient(90deg, #29b6f6, #d63384);
+
+  color: white;
+
+  border-radius: 20px;
+
+  padding: 35px 25px;
+
+  text-align: center;
+
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.offer-card h2 {
+  font-weight: bold;
+}
+
+.offer-card p {
+  margin: 20px 0;
+}
+
+.offer-card .btn {
+  padding: 10px 25px;
+}
+
+
+
+.contact-bg {
+  background: #d9f2ff;
+
+  min-height: 100vh;
+
+  padding: 60px 0;
+}
+
+.contact-heading {
+  text-align: center;
+
+  color: #d63384;
+
+  font-size: 50px;
+
+  font-weight: bold;
+
+  margin-bottom: 50px;
+}
+
+.contact-card {
+  background: #fff1f6;
+
+  border-radius: 10px;
+
+  padding: 35px;
+
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+
+  height: 100%;
+}
+
+.contact-title {
+  color: #d63384;
+
+  font-weight: medium;
+}
+
+.contact-text {
+  font-size: 15px;
+
+  line-height: 1.8;
+
+  text-align: center;
+}
+
+.contact-card h4 {
+  text-align: center;
+
+  color: #333;
+}
+
+.form-control {
+  height: 50px;
+
+  border-radius: 6px;
+}
+
+textarea.form-control {
+  height: auto;
+}
+
+.contact-btn {
+  background: #d63384;
+
+  color: white;
+
+  font-size: 15px;
+
+  border: none;
+}
+
+.contact-btn:hover {
+  background: #b91c6d;
+
+  color: white;
+}
+
+.cart-bg {
+  min-height: 100vh;
+  background: #f8f9fa;
+}
+
+.cart-title {
+  text-align: center;
+  color: #d63384;
+  font-size: 45px;
+  font-weight: bold;
+  margin-bottom: 40px;
+}
+
+.card {
+  border-radius: 15px;
+}
+
+.card img {
+  object-fit: contain;
+}
