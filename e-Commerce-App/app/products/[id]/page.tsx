@@ -1,7 +1,15 @@
 import Image from "next/image";
 import { notFound } from "next/navigation";
 
-async function getProduct(id: string) {
+type Product = {
+  id: number;
+  title: string;
+  price: number;
+  description: string;
+  image: string;
+};
+
+async function getProduct(id: string): Promise<Product> {
   const res = await fetch(
     `https://fakestoreapi.com/products/${id}`,
     {
@@ -19,14 +27,16 @@ async function getProduct(id: string) {
 export default async function ProductDetails({
   params,
 }: {
-  params: { id: string };
+  params: Promise<{ id: string }>;
 }) {
-  const product = await getProduct(params.id);
+  const { id } = await params;
+
+  const product = await getProduct(id);
+
 
   return (
     <div className="container py-5">
       <div className="row align-items-center">
-
         <div className="col-md-5 text-center">
           <Image
             src={product.image}
@@ -39,7 +49,6 @@ export default async function ProductDetails({
         </div>
 
         <div className="col-md-7">
-
           <h2 className="fw-bold">{product.title}</h2>
 
           <h3 className="text-danger mt-3">
@@ -48,12 +57,7 @@ export default async function ProductDetails({
 
           <p className="mt-4">{product.description}</p>
 
-          <button className="btn btn-warning">
-            Add To Cart
-          </button>
-
         </div>
-
       </div>
     </div>
   );
