@@ -1,3 +1,4 @@
+
 export type Product = {
   id: number;
   title: string;
@@ -5,8 +6,7 @@ export type Product = {
   description: string;
   category: string;
   image: string;
-  rating: {
-    rate: number;
-    count: number;
-  };
+  thumbnail?: string;
+  rating: number;
+  stock?: number;
 };

@@ -8,7 +8,7 @@ type Product = {
   id: number;
   title: string;
   price: number;
-  image: string;
+  thumbnail: string;
 };
 
 export default function ProductCard({
@@ -30,7 +30,7 @@ export default function ProductCard({
       >
         <div className="text-center pt-4">
           <Image
-            src={product.image}
+            src={product.thumbnail}
             alt={product.title}
             width={150}
             height={150}
@@ -75,7 +75,7 @@ export default function ProductCard({
                   id: product.id,
                   title: product.title,
                   price: product.price,
-                  image: product.image,
+                  image: product.thumbnail,
                 })
               }
             >

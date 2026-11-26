@@ -1,15 +1,9 @@
 "use client";
 
-import Link from "next/link";
-
 const offers = [
   {
-    title: "Beauty Deals",
-    description: "Exclusive beauty and skincare offers.",
-  },
-  {
-    title: "Fashion Sale",
-    description: "Trending styles with huge discounts.",
+    title: "Flash Sale",
+    description: "Up to 50% off on selected products.",
   },
   {
     title: "Buy 1 Get 1 Free",
@@ -25,36 +19,28 @@ const offers = [
   },
   {
     title: "Jewellery",
-    description: "Luxury collections with amazing offers.",
+    description: "Luxury collection at special prices.",
   },
 ];
 
 export default function OfferSection() {
   return (
-    <section className="container my-5">
+    <section className="offers-section">
+      <h1>Today's Special Offers</h1>
 
-      <h1 className="text-center fw-bold text-pink mb-5">
-        Today's Special Offers
-      </h1>
+      <div className="offers-wrapper">
+        <div className="offers-container">
+          {offers.map((offer, index) => (
+            <div className="offer-card" key={index}>
+              <h2>{offer.title}</h2>
 
-      <div className="offer-scroll">
+              <p>{offer.description}</p>
 
-        {offers.map((offer, index) => (
-          <div className="offer-card" key={index}>
-
-            <h2>{offer.title}</h2>
-
-            <p>{offer.description}</p>
-
-            <Link href="/products" className="btn btn-warning">
-              Shop Now
-            </Link>
-
-          </div>
-        ))}
-
+              <button>Shop Now</button>
+            </div>
+          ))}
+        </div>
       </div>
-
     </section>
   );
 }

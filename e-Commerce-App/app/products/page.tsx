@@ -4,11 +4,11 @@ type Product = {
   id: number;
   title: string;
   price: number;
-  image: string;
+  thumbnail: string;
 };
 
 async function getProducts(): Promise<Product[]> {
-  const res = await fetch("https://fakestoreapi.com/products", {
+  const res = await fetch("https://dummyjson.com/products", {
     cache: "no-store",
   });
 
@@ -16,7 +16,8 @@ async function getProducts(): Promise<Product[]> {
     throw new Error("Failed to fetch products");
   }
 
-  return res.json();
+  const data = await res.json();
+  return data.products;
 }
 
 export default async function ProductsPage() {
@@ -33,10 +34,7 @@ export default async function ProductsPage() {
 
       <div className="row g-4">
         {products.map((product) => (
-          <ProductCard
-            key={product.id}
-            product={product}
-          />
+          <ProductCard key={product.id} product={product} />
         ))}
       </div>
     </div>

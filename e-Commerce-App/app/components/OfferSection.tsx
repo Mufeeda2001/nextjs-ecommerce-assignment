@@ -40,18 +40,23 @@ export default function OfferSection() {
       <div className="offer-scroll">
 
         {offers.map((offer, index) => (
-          <div className="offer-card" key={index}>
+  <div className="offer-card" key={index}>
+    <h2>{offer.title}</h2>
 
-            <h2>{offer.title}</h2>
+    <p>{offer.description}</p>
 
-            <p>{offer.description}</p>
-
-            <Link href="/products" className="btn btn-warning">
-              Shop Now
-            </Link>
-
-          </div>
-        ))}
+    <Link
+      href={
+        offer.title === "Fashion Sale"
+          ? "/fashion-sale"
+          : "/products"
+      }
+      className="btn btn-warning"
+    >
+      Shop Now
+    </Link>
+  </div>
+))}
 
       </div>
 

@@ -6,12 +6,12 @@ type Product = {
   title: string;
   price: number;
   description: string;
-  image: string;
+  thumbnail: string;
 };
 
 async function getProduct(id: string): Promise<Product> {
   const res = await fetch(
-    `https://fakestoreapi.com/products/${id}`,
+    `https://dummyjson.com/products/${id}`,
     {
       cache: "no-store",
     }
@@ -39,13 +39,13 @@ export default async function ProductDetails({
       <div className="row align-items-center">
         <div className="col-md-5 text-center">
           <Image
-            src={product.image}
-            alt={product.title}
-            width={300}
-            height={300}
-            className="img-fluid"
-            style={{ objectFit: "contain" }}
-          />
+  src={product.thumbnail}
+  alt={product.title}
+  width={300}
+  height={300}
+  className="img-fluid"
+  style={{ objectFit: "contain" }}
+/>
         </div>
 
         <div className="col-md-7">
